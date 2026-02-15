@@ -1,0 +1,14 @@
+{
+  "tasks": {
+    "start": "deno run --allow-net --allow-read main.ts",
+    "deploy": "deployctl deploy --project=training-timer --include=./"
+  },
+  "imports": {
+    "@std/http/": "jsr:@std/http/"
+  },
+  "deploy": {
+    "project": "training-timer",
+    "exclude": [".git", "node_modules", ".vscode"],
+    "include": ["./"]
+  }
+}
