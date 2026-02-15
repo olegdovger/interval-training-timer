@@ -1,4 +1,4 @@
-const CACHE_NAME = 'training-timer-v1';
+const CACHE_NAME = 'training-timer-v3';
 const urlsToCache = [
   '/',
   '/index.html',

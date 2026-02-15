@@ -1,17 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
   <defs>
-    <linearGradient id="grad192" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#333;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#000;stop-opacity:1" />
-    </linearGradient>
+    <radialGradient id="sun192" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" style="stop-color:#e8453c;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#1a1714;stop-opacity:0" />
+    </radialGradient>
   </defs>
-  <rect width="192" height="192" rx="32" fill="url(#grad192)"/>
-  <circle cx="96" cy="96" r="60" fill="none" stroke="#fff" stroke-width="8"/>
-  <circle cx="96" cy="96" r="8" fill="#fff"/>
-  <path d="M96 96 L96 56" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
-  <path d="M96 96 L120 108" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
-  <circle cx="96" cy="36" r="6" fill="#ff4444"/>
-  <circle cx="156" cy="96" r="6" fill="#44ff44"/>
-  <circle cx="96" cy="156" r="6" fill="#4444ff"/>
-  <circle cx="36" cy="96" r="6" fill="#ffff44"/>
+  <!-- Dark ground -->
+  <rect width="192" height="192" fill="#1a1714"/>
+  <!-- Atmospheric red haze -->
+  <rect width="192" height="192" fill="url(#sun192)"/>
+  <!-- Timer ring — thin, clean -->
+  <circle cx="96" cy="96" r="58" fill="none" stroke="#3a3530" stroke-width="2"/>
+  <!-- Partial progress arc -->
+  <circle cx="96" cy="96" r="58" fill="none" stroke="#e8453c" stroke-width="4"
+    stroke-dasharray="110 254" transform="rotate(-90 96 96)"/>
+  <!-- Center dot -->
+  <circle cx="96" cy="96" r="4" fill="#e8453c"/>
+  <!-- Minute hand -->
+  <line x1="96" y1="96" x2="96" y2="54" stroke="#a8a098" stroke-width="4" stroke-linecap="square"/>
+  <!-- Hour hand -->
+  <line x1="96" y1="96" x2="116" y2="106" stroke="#a8a098" stroke-width="3" stroke-linecap="square"/>
+  <!-- Tick marks -->
+  <rect x="94" y="34" width="4" height="8" fill="#e8453c"/>
+  <rect x="150" y="94" width="8" height="4" fill="#3a3530"/>
+  <rect x="94" y="150" width="4" height="8" fill="#3a3530"/>
+  <rect x="34" y="94" width="8" height="4" fill="#3a3530"/>
 </svg>
