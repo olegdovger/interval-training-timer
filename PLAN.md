@@ -38,33 +38,38 @@ training-timer/
   - Slide-out history panel (right side)
 
 ### styles.css
-- CSS custom properties for theming (black/white)
-- Dark mode by default, light mode toggle
-- Circular progress ring animation
+- CSS custom properties for theming (Terminator/Brutalist style: Black/Red high contrast)
+- Monospace/Industrial typography
+- Dark mode by default (Black background, Red text/accents)
+- Circular progress ring animation with "glitch" or "scanline" aesthetic
 - Pulsing animation during work phase
 - Smooth CSS transitions for all state changes
 - Slide-out panel animation
 - Responsive design (mobile-first)
+- Focus Mode: Classes to hide header/presets when running
+- Long-press animation for Stop button (background fill)
 
 ### app.js
 - Mode selection handling
 - Timer state management
-- UI updates
+- UI updates (Focus Mode toggling)
 - Theme switching
 - History panel toggle
 - Animation toggle
+- Long-press handler for Stop button
 
 ### timer.js
 - Timer engine with requestAnimationFrame
 - Phase management (work/relax)
 - Set counting
-- 3-second countdown at start/end
+- Initial 5-second delay before first set
+- 5-second countdown at end of set
 - Pause/resume functionality
 
 ### audio.js
 - Web Audio API context
 - Beep generator function
-- 3-beep countdown sequence
+- 5-beep countdown sequence
 - Volume control
 
 ### storage.js
